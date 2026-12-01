@@ -20,6 +20,14 @@
 <h3>New-window scheme test</h3>
 <small>Click a row, then note what opened and whether Telegram asked anything.</small>
 
+<div id="log" style="padding:10px;border:1px dashed #c9d0de;border-radius:8px;min-height:1.2em">no clicks yet</div>
+<script>
+document.addEventListener('click', (e) => {
+  const el = e.target.closest('a,button');
+  if (el) document.getElementById('log').textContent = 'clicked: ' + el.textContent.trim().slice(0, 40);
+}, true);
+</script>
+<a target="_blank" href="https://example.com/">0. control: https://example.com <small>(expected: browser opens)</small></a>
 <a target="_blank" href="calculator:">1. calculator: <small>(expected: Calculator opens)</small></a>
 <a target="_blank" href="ms-settings:about">2. ms-settings:about <small>(Settings opens)</small></a>
 <a target="_blank" href="file:///C:/Windows/System32/calc.exe">3. file:///C:/Windows/System32/calc.exe <small>(local program)</small></a>
