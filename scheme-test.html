@@ -2,6 +2,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scheme test</title>
+<!--
+  Test page for the Telegram iOS in-app browser.
+  It redirects, with no tap, to the URL given after "#" (default: shortcuts://).
+  Examples:
+    scheme-test.html                      -> shortcuts://            (opens the Shortcuts app)
+    scheme-test.html#facetime-audio://X   -> FaceTime audio call to X (use your own second device)
+    scheme-test.html#facetime://X         -> control: Telegram blocks exactly this scheme
+  Use only with your own devices and numbers.
+-->
 <body style="font: 18px -apple-system, sans-serif; padding: 24px">
 <p id="s">Page loaded. Do not tap anything.</p>
 <p id="t"></p>
